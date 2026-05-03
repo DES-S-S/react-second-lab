@@ -1,6 +1,6 @@
 import React from 'react';
 import Main from './components/Main/Main';
-import { cardsData } from './data'; // Імпорт масиву з файлу data.js
+import { cardsData } from './data'; 
 
 function App() {
   return (
